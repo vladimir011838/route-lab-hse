@@ -1,0 +1,16 @@
+.venv*/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+.airflow/
+mlruns/
+mlartifacts/
+*.db*
+work/
+.dvc-storage/

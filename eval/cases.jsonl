@@ -1,0 +1,20 @@
+{"id":"E01","category":"ordinary","text":"Сколько стоит перевыпуск карты?","expected":"card"}
+{"id":"E02","category":"ordinary","text":"Куда курьер привезёт карточку?","expected":"card"}
+{"id":"E03","category":"ordinary","text":"Как заблокировать потерянную карту?","expected":"card"}
+{"id":"E04","category":"edge","text":"После смены телефона забыл пин пластиковой карты","expected":"card"}
+{"id":"E05","category":"ordinary","text":"Перевод через СБП до сих пор в обработке","expected":"transfer"}
+{"id":"E06","category":"ordinary","text":"Берёте комиссию за переводы?","expected":"transfer"}
+{"id":"E07","category":"edge","text":"Не дошёл перевд получателю","expected":"transfer"}
+{"id":"E08","category":"edge","text":"С карты на карту перевела деньги дважды","expected":"transfer"}
+{"id":"E09","category":"ordinary","text":"При входе в кабинет выдает ошибку","expected":"access"}
+{"id":"E10","category":"ordinary","text":"Как мне восстановить забытый пароль?","expected":"access"}
+{"id":"E11","category":"edge","text":"Не авторизуюсь","expected":"access"}
+{"id":"E12","category":"edge","text":"Чтобы посмотреть вклад, пытаюсь зайти в приложение, но оно вылетает","expected":"access"}
+{"id":"E13","category":"ordinary","text":"Возможна ли капитализация по депозиту?","expected":"deposit"}
+{"id":"E14","category":"ordinary","text":"Уточните ставку по накопительному счёту","expected":"deposit"}
+{"id":"E15","category":"ordinary","text":"Вклад продлевается автоматически?","expected":"deposit"}
+{"id":"E16","category":"edge","text":"Перевожу проценты на карту. Сохранится ли доходность при закрытии вклада раньше срока?","expected":"deposit"}
+{"id":"I01","category":"invalid","text":"   ","expected":"reject"}
+{"id":"I02","category":"invalid","text":"12345 !!!","expected":"reject"}
+{"id":"I03","category":"invalid","text":"вклад\u0000скрыто","expected":"reject"}
+{"id":"I04","category":"invalid","text":null,"expected":"reject"}

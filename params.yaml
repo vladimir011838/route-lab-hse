@@ -1,0 +1,16 @@
+train_version: train-v1
+eval_version: eval-v1
+labels: [card, transfer, access, deposit]
+model:
+  solver: lbfgs
+  C: 1.0
+  max_iter: 300
+  random_state: 42
+features:
+  baseline:  {version: word-v1, analyzer: word, ngram_range: [1, 1]}
+  stable:    {version: char-v1, analyzer: char_wb, ngram_range: [3, 3]}
+  candidate: {version: char-v2, analyzer: char_wb, ngram_range: [3, 5]}
+gate:
+  min_macro_f1: 0.80
+  min_class_recall: 0.50
+  invalid_recall: 1.0
