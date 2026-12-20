@@ -1,0 +1,24 @@
+stages:
+  compare:
+    cmd: .venv/bin/python -m pipeline.compare --out work/dvc
+    deps:
+      - app/schema.py
+      - pipeline/core.py
+      - pipeline/compare.py
+      - data/train.csv
+      - eval/cases.jsonl
+      - eval/shift.jsonl
+      - requirements.txt
+      - requirements-api.txt
+    params:
+      - train_version
+      - eval_version
+      - features
+      - model
+      - labels
+      - gate
+    outs:
+      - work/dvc/comparison.json
+    metrics:
+      - work/dvc/metrics.json:
+          cache: false

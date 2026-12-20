@@ -1,0 +1,16 @@
+{"id":"S01","text":"Пластик так и не доехал, как быть?","expected":"card","category":"edge"}
+{"id":"S02","text":"Карту зажевало, не возвращает","expected":"card","category":"edge"}
+{"id":"S03","text":"Кошелёк утащили, срочно заморозьте пластик","expected":"card","category":"edge"}
+{"id":"S04","text":"Не могу расплатиться на кассе бесконтактно","expected":"card","category":"edge"}
+{"id":"S05","text":"У меня ушли, а другу так и не упали","expected":"transfer","category":"edge"}
+{"id":"S06","text":"Вчера перекинул с карты на карту и тишина","expected":"transfer","category":"edge"}
+{"id":"S07","text":"Получатель говорит, что перечисление не дошло","expected":"transfer","category":"edge"}
+{"id":"S08","text":"Можно отозвать отправленную сумму?","expected":"transfer","category":"edge"}
+{"id":"S09","text":"Мобильный банк выкидывает при старте","expected":"access","category":"edge"}
+{"id":"S10","text":"Не залогиниться с нового устройства","expected":"access","category":"edge"}
+{"id":"S11","text":"Забыла данные для авторизации","expected":"access","category":"edge"}
+{"id":"S12","text":"На экране входа бесконечно крутится колёсико","expected":"access","category":"edge"}
+{"id":"S13","text":"Накопления перестали приносить доход","expected":"deposit","category":"edge"}
+{"id":"S14","text":"Под какой процент сейчас можно разместить на полгода?","expected":"deposit","category":"edge"}
+{"id":"S15","text":"Что будет с процентами, если всё забрать раньше?","expected":"deposit","category":"edge"}
+{"id":"S16","text":"Если договор не продлевать, куда вернутся сбережения?","expected":"deposit","category":"edge"}

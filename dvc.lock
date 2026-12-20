@@ -1,0 +1,83 @@
+schema: '2.0'
+stages:
+  compare:
+    cmd: .venv/bin/python -m pipeline.compare --out work/dvc
+    deps:
+    - path: app/schema.py
+      hash: md5
+      md5: b9df8ee4f103bdcfa4de365c9f13370f
+      size: 917
+    - path: data/train.csv
+      hash: md5
+      md5: 3578fbec0ef23f53eb9e4fc1b3127adf
+      size: 6326
+    - path: eval/cases.jsonl
+      hash: md5
+      md5: 5627f1fcbe881dc758f1df85bcbecf1e
+      size: 2479
+    - path: eval/shift.jsonl
+      hash: md5
+      md5: cf54499d0f909a16b2ecaa4b3f68686d
+      size: 2160
+    - path: pipeline/compare.py
+      hash: md5
+      md5: c208139fe525e7bd21b1ee65ecac1228
+      size: 583
+    - path: pipeline/core.py
+      hash: md5
+      md5: eab7b8d54d41491c423c2ea8e924d9d5
+      size: 6499
+    - path: requirements-api.txt
+      hash: md5
+      md5: a4fbd11d7b9d853f07edb1963ba67476
+      size: 132
+    - path: requirements.txt
+      hash: md5
+      md5: d4af87a10c71be64d4be733a47aeb32e
+      size: 114
+    params:
+      params.yaml:
+        eval_version: eval-v1
+        features:
+          baseline:
+            version: word-v1
+            analyzer: word
+            ngram_range:
+            - 1
+            - 1
+          stable:
+            version: char-v1
+            analyzer: char_wb
+            ngram_range:
+            - 3
+            - 3
+          candidate:
+            version: char-v2
+            analyzer: char_wb
+            ngram_range:
+            - 3
+            - 5
+        gate:
+          min_macro_f1: 0.8
+          min_class_recall: 0.5
+          invalid_recall: 1.0
+        labels:
+        - card
+        - transfer
+        - access
+        - deposit
+        model:
+          solver: lbfgs
+          C: 1.0
+          max_iter: 300
+          random_state: 42
+        train_version: train-v1
+    outs:
+    - path: work/dvc/comparison.json
+      hash: md5
+      md5: 11cf61794665d370832a5922dd9e9506
+      size: 36520
+    - path: work/dvc/metrics.json
+      hash: md5
+      md5: 3889c1ed12e82f22fa4f439f7abf11e7
+      size: 413

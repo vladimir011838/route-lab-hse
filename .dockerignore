@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!requirements-api.txt
+!app/
+!app/*.py
+!work/
+!work/releases/
+!work/releases/index.json
+!work/releases/*/
+!work/releases/*/manifest.json
+!work/releases/*/model.pkl
+**/__pycache__/
+**/*.pyc
