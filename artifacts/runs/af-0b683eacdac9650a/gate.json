@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "invalid": true,
+    "macro_f1": true,
+    "recall": true,
+    "valid": true
+  },
+  "passed": true,
+  "report_sha256": "ab0bcc4f1233352c8aba4dec32cea1976d6babc199e2350615ddfdf442fa0298",
+  "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+  "run_sha256": "2fe596c0e62ce3fb641973ab06690a433ffbacf4bad4fa7cb44e77d0250ca27d",
+  "thresholds": {
+    "invalid_recall": 1.0,
+    "min_class_recall": 0.5,
+    "min_macro_f1": 0.8
+  }
+}

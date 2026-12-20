@@ -1,0 +1,16 @@
+{
+  "batch": "af-96b1c03dcfd469a8",
+  "commit": "4d97c01a6eee4ae55ae967f7c800b7e1fd481e3f",
+  "eval_version": "eval-v1",
+  "feature_version": "char-v2",
+  "model_sha256": "7a19e8d6711bd9b656c228ae5f5f67f7ecf80bfee0859c5c1c43e3ffcb07e7ac",
+  "registry": "TicketRouter",
+  "registry_status": "READY",
+  "registry_uri": "models:/TicketRouter/3",
+  "registry_version": "3",
+  "run_id": "6f6e93114f3943bfa98966e6dcfedc03",
+  "source_sha256": "75c08cfe9bdf32fdb7d1a2989ad99d2fb8a580c9dc990d1e852b62f0c7ac1fe2",
+  "target": "candidate",
+  "train_version": "train-v1",
+  "version": "candidate-r3"
+}

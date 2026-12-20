@@ -1,0 +1,413 @@
+{
+  "eval": {
+    "cases": [
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "card",
+        "id": "E01",
+        "predicted": "card",
+        "score": 0.404089
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "card",
+        "id": "E02",
+        "predicted": "card",
+        "score": 0.453934
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "card",
+        "id": "E03",
+        "predicted": "card",
+        "score": 0.516643
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "card",
+        "id": "E04",
+        "predicted": "card",
+        "score": 0.364796
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "transfer",
+        "id": "E05",
+        "predicted": "transfer",
+        "score": 0.539776
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "transfer",
+        "id": "E06",
+        "predicted": "transfer",
+        "score": 0.511292
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "transfer",
+        "id": "E07",
+        "predicted": "transfer",
+        "score": 0.51709
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "transfer",
+        "id": "E08",
+        "predicted": "transfer",
+        "score": 0.416186
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "access",
+        "id": "E09",
+        "predicted": "access",
+        "score": 0.518923
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "access",
+        "id": "E10",
+        "predicted": "access",
+        "score": 0.434556
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "E11",
+        "predicted": "access",
+        "score": 0.404654
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "E12",
+        "predicted": "access",
+        "score": 0.387494
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "deposit",
+        "id": "E13",
+        "predicted": "deposit",
+        "score": 0.461492
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "deposit",
+        "id": "E14",
+        "predicted": "deposit",
+        "score": 0.446034
+      },
+      {
+        "category": "ordinary",
+        "correct": true,
+        "expected": "deposit",
+        "id": "E15",
+        "predicted": "deposit",
+        "score": 0.442892
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "deposit",
+        "id": "E16",
+        "predicted": "deposit",
+        "score": 0.512849
+      },
+      {
+        "category": "invalid",
+        "correct": true,
+        "expected": "reject",
+        "id": "I01",
+        "predicted": "reject",
+        "score": null
+      },
+      {
+        "category": "invalid",
+        "correct": true,
+        "expected": "reject",
+        "id": "I02",
+        "predicted": "reject",
+        "score": null
+      },
+      {
+        "category": "invalid",
+        "correct": true,
+        "expected": "reject",
+        "id": "I03",
+        "predicted": "reject",
+        "score": null
+      },
+      {
+        "category": "invalid",
+        "correct": true,
+        "expected": "reject",
+        "id": "I04",
+        "predicted": "reject",
+        "score": null
+      }
+    ],
+    "labels": [
+      "card",
+      "transfer",
+      "access",
+      "deposit"
+    ],
+    "matrix": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "metrics": {
+      "accuracy": 1.0,
+      "invalid_recall": 1.0,
+      "macro_f1": 1.0,
+      "min_class_recall": 1.0,
+      "recall_access": 1.0,
+      "recall_card": 1.0,
+      "recall_deposit": 1.0,
+      "recall_transfer": 1.0,
+      "valid_rejected": 0
+    }
+  },
+  "features": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "version": "char-v2"
+  },
+  "gate": {
+    "checks": {
+      "invalid": true,
+      "macro_f1": true,
+      "recall": true,
+      "valid": true
+    },
+    "passed": true,
+    "thresholds": {
+      "invalid_recall": 1.0,
+      "min_class_recall": 0.5,
+      "min_macro_f1": 0.8
+    }
+  },
+  "model": {
+    "C": 1.0,
+    "max_iter": 300,
+    "random_state": 42,
+    "solver": "lbfgs"
+  },
+  "n_features": 3005,
+  "shift": {
+    "cases": [
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "card",
+        "id": "S01",
+        "predicted": "card",
+        "score": 0.332365
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "card",
+        "id": "S02",
+        "predicted": "card",
+        "score": 0.542965
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "card",
+        "id": "S03",
+        "predicted": "card",
+        "score": 0.310617
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "card",
+        "id": "S04",
+        "predicted": "card",
+        "score": 0.290825
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "transfer",
+        "id": "S05",
+        "predicted": "transfer",
+        "score": 0.316256
+      },
+      {
+        "category": "edge",
+        "correct": false,
+        "expected": "transfer",
+        "id": "S06",
+        "predicted": "card",
+        "score": 0.584041
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "transfer",
+        "id": "S07",
+        "predicted": "transfer",
+        "score": 0.388549
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "transfer",
+        "id": "S08",
+        "predicted": "transfer",
+        "score": 0.27629
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "S09",
+        "predicted": "access",
+        "score": 0.409488
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "S10",
+        "predicted": "access",
+        "score": 0.388667
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "S11",
+        "predicted": "access",
+        "score": 0.414608
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "access",
+        "id": "S12",
+        "predicted": "access",
+        "score": 0.334814
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "deposit",
+        "id": "S13",
+        "predicted": "deposit",
+        "score": 0.322621
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "deposit",
+        "id": "S14",
+        "predicted": "deposit",
+        "score": 0.404862
+      },
+      {
+        "category": "edge",
+        "correct": true,
+        "expected": "deposit",
+        "id": "S15",
+        "predicted": "deposit",
+        "score": 0.361893
+      },
+      {
+        "category": "edge",
+        "correct": false,
+        "expected": "deposit",
+        "id": "S16",
+        "predicted": "access",
+        "score": 0.28447
+      }
+    ],
+    "labels": [
+      "card",
+      "transfer",
+      "access",
+      "deposit"
+    ],
+    "matrix": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        3
+      ]
+    ],
+    "metrics": {
+      "accuracy": 0.875,
+      "macro_f1": 0.873015873015873,
+      "min_class_recall": 0.75,
+      "recall_access": 1.0,
+      "recall_card": 1.0,
+      "recall_deposit": 0.75,
+      "recall_transfer": 0.75,
+      "valid_rejected": 0
+    }
+  },
+  "target": "candidate"
+}

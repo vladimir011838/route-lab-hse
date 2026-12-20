@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    "evaluation/lineage.json",
+    "evaluation/matrix.png",
+    "evaluation/params.yaml",
+    "evaluation/report.json"
+  ],
+  "experiment": "bank-ticket-routing",
+  "experiment_id": "1",
+  "metrics": {
+    "accuracy": 0.5,
+    "invalid_recall": 1.0,
+    "macro_f1": 0.5,
+    "min_class_recall": 0.0,
+    "n_features": 3005.0,
+    "recall_access": 1.0,
+    "recall_card": 0.0,
+    "recall_deposit": 1.0,
+    "recall_transfer": 0.0,
+    "shift_accuracy": 0.5,
+    "shift_macro_f1": 0.4920634920634921,
+    "shift_min_class_recall": 0.0,
+    "shift_recall_access": 1.0,
+    "shift_recall_card": 0.0,
+    "shift_recall_deposit": 0.75,
+    "shift_recall_transfer": 0.25,
+    "shift_valid_rejected": 0.0,
+    "valid_rejected": 0.0
+  },
+  "model_sha256": "eb0a088293f3864a93cc3d45608809cdbeb5185ed7f6a49cefc499ea066c5caa",
+  "model_uri": "models:/m-b62c7b1f1a524172a755ad4c91f52e36",
+  "params": {
+    "C": "1.0",
+    "algorithm": "TF-IDF + LogisticRegression",
+    "analyzer": "char_wb",
+    "label_swap": "True",
+    "max_iter": "300",
+    "ngram_range": "[3, 5]",
+    "python": "3.12.16",
+    "random_state": "42",
+    "solver": "lbfgs",
+    "target": "fault",
+    "train_size": "80",
+    "version": "char-v2"
+  },
+  "run_id": "53b5d12fd6884a27ad921a5398665ac2",
+  "status": "FINISHED",
+  "tags": {
+    "batch": "af-a1fc2b415ef5e01f",
+    "commit": "4d97c01a6eee4ae55ae967f7c800b7e1fd481e3f",
+    "dag_run_id": "manual__2026-12-20T10:01:59.689510+00:00",
+    "data/train.csv": "87eed71d53f5c66086637e705ff3cbc786c4116b025c29d1381869394a4d4cf0",
+    "eval/cases.jsonl": "0e80780c9360891df1cb43d4a80f68d1ff00491a5640fffff757e3535976654a",
+    "eval/shift.jsonl": "e5d8e55dbbbc961e6fd7bec2d65daec62af7da0590f860afb343bb180fcf4a58",
+    "eval_version": "eval-v1",
+    "feature_version": "char-v2",
+    "gate": "blocked",
+    "params.yaml": "f37773d7b4d6bab76c7f5e06816473e214640431c2498b5c0ef71070fdcb6855",
+    "source_sha256": "75c08cfe9bdf32fdb7d1a2989ad99d2fb8a580c9dc990d1e852b62f0c7ac1fe2",
+    "train_version": "train-v1"
+  }
+}

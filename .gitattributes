@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.zip binary
+*.png binary
+*.ipynb text eol=lf
+artifacts/http/feedback.csv -text

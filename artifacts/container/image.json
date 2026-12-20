@@ -1,0 +1,25 @@
+{
+  "image": "route-lab:1.0.0",
+  "format": "Docker save",
+  "image_id": "sha256:f89af4a266ee2a0419aa0259865da797163316d39f1fe49c631532fa23d74bf4",
+  "base": "python:3.12-slim",
+  "python": "3.12.16",
+  "base_config": "sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9",
+  "platform": "linux/amd64",
+  "layers": [
+    "sha256:5b11032656790007429937b1b817bd11c005fbae30d9dc7733e7fadbe47c8f92",
+    "sha256:b6acbce72696d172637ac57a33944636932e891e6893a5e57b39112403c611a9",
+    "sha256:73d1522365e9043532eca237c2fb0a75517baf98522504b948000c2766400eb5",
+    "sha256:457314a949a5d884fa2e812da4471eae05455cec6119a15dce8b2bfe2e44b451",
+    "sha256:92f0b4fa7f3e3878b2bb86daee7cd813b4b599e28af880cf990f694d230dc70f"
+  ],
+  "method": "Official base + pip target in udocker + application layer packaged with Python tarfile. Docker Engine not installed.",
+  "created": "2026-12-20T10:02:21.232126Z",
+  "archive": "route-lab-linux-amd64.tar.gz",
+  "archive_sha256": "1583477e9e52a4ddf40f0b3fb7e4a1b5d5fccd01f6a405c8124422ae5902cd79",
+  "runtime": "udocker 1.3.17 / F3",
+  "smoke": [
+    "candidate-r4",
+    "stable-r2"
+  ]
+}

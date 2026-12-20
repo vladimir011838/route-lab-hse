@@ -1,0 +1,78 @@
+{
+  "health": {
+    "status": "ok",
+    "version": "candidate-r4"
+  },
+  "manifest": {
+    "batch": "af-0b683eacdac9650a",
+    "commit": "4d97c01a6eee4ae55ae967f7c800b7e1fd481e3f",
+    "eval_version": "eval-v1",
+    "feature_version": "char-v2",
+    "model_sha256": "7a19e8d6711bd9b656c228ae5f5f67f7ecf80bfee0859c5c1c43e3ffcb07e7ac",
+    "registry": "TicketRouter",
+    "registry_status": "READY",
+    "registry_uri": "models:/TicketRouter/4",
+    "registry_version": "4",
+    "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+    "source_sha256": "75c08cfe9bdf32fdb7d1a2989ad99d2fb8a580c9dc990d1e852b62f0c7ac1fe2",
+    "target": "candidate",
+    "train_version": "train-v1",
+    "version": "candidate-r4"
+  },
+  "responses": [
+    {
+      "http": 200,
+      "inference_ms": 1.216,
+      "label": "card",
+      "request_id": "0f131138de884206ba2cec380ebe2e3d",
+      "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+      "score": 0.531069,
+      "version": "candidate-r4"
+    },
+    {
+      "http": 200,
+      "inference_ms": 0.656,
+      "label": "transfer",
+      "request_id": "b373bbe766474541a4ce2183f2490d27",
+      "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+      "score": 0.59565,
+      "version": "candidate-r4"
+    },
+    {
+      "http": 200,
+      "inference_ms": 0.575,
+      "label": "access",
+      "request_id": "7c797b49c13f47ddb905c7f8812befb7",
+      "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+      "score": 0.525511,
+      "version": "candidate-r4"
+    },
+    {
+      "http": 200,
+      "inference_ms": 0.631,
+      "label": "deposit",
+      "request_id": "4a83110d751b4e5e8a49d89c23d11c73",
+      "run_id": "ee7b36ae55b8486dadbba7003cdfafb3",
+      "score": 0.530438,
+      "version": "candidate-r4"
+    },
+    {
+      "detail": "Передайте одно поле text, от 1 до 500 символов с русскими буквами без управляющих символов",
+      "http": 422,
+      "request_id": "7e4d6cc8d4794324833bb26bd60245f5",
+      "version": "candidate-r4"
+    },
+    {
+      "detail": "Передайте одно поле text, от 1 до 500 символов с русскими буквами без управляющих символов",
+      "http": 422,
+      "request_id": "e6788f0c153047ae9f69cc1103102069",
+      "version": "candidate-r4"
+    },
+    {
+      "detail": "Передайте одно поле text, от 1 до 500 символов с русскими буквами без управляющих символов",
+      "http": 422,
+      "request_id": "ab8b09f2ba3d47389eac947514a0a7e8",
+      "version": "candidate-r4"
+    }
+  ]
+}

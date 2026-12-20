@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "macro_f1": 0.9365079365079365,
+    "passed": 1,
+    "shift_macro_f1": 0.3595238095238095
+  },
+  "candidate": {
+    "macro_f1": 1.0,
+    "passed": 1,
+    "shift_macro_f1": 0.873015873015873
+  },
+  "fault": {
+    "macro_f1": 0.5,
+    "passed": 0,
+    "shift_macro_f1": 0.4920634920634921
+  },
+  "stable": {
+    "macro_f1": 1.0,
+    "passed": 1,
+    "shift_macro_f1": 0.8740079365079365
+  }
+}

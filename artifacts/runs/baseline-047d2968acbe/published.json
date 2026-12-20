@@ -1,0 +1,16 @@
+{
+  "batch": "baseline-047d2968acbe",
+  "commit": "4d97c01a6eee4ae55ae967f7c800b7e1fd481e3f",
+  "eval_version": "eval-v1",
+  "feature_version": "word-v1",
+  "model_sha256": "b2c270bdec3f4a29f734729597cacb0c380295af3a49bf6f888f688eff0dcc77",
+  "registry": "TicketRouter",
+  "registry_status": "READY",
+  "registry_uri": "models:/TicketRouter/1",
+  "registry_version": "1",
+  "run_id": "26d36ad616b64c29a5e64f18c72a5b1c",
+  "source_sha256": "75c08cfe9bdf32fdb7d1a2989ad99d2fb8a580c9dc990d1e852b62f0c7ac1fe2",
+  "target": "baseline",
+  "train_version": "train-v1",
+  "version": "baseline-r1"
+}

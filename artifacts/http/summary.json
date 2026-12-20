@@ -1,0 +1,34 @@
+{
+  "candidate-r4": {
+    "errors_5xx": 0,
+    "http": {
+      "200": 38,
+      "422": 7
+    },
+    "input_chars": 1356,
+    "macro_f1": 0.9372549019607843,
+    "median_inference_ms": 0.5385,
+    "p50_ms": 1.213,
+    "p95_ms": 2.222,
+    "predict": 43,
+    "quality": "small_sample",
+    "requests": 45,
+    "reviewed": 32
+  },
+  "stable-r2": {
+    "errors_5xx": 0,
+    "http": {
+      "200": 38,
+      "422": 7
+    },
+    "input_chars": 1356,
+    "macro_f1": 0.9373774509803923,
+    "median_inference_ms": 0.405,
+    "p50_ms": 1.0125,
+    "p95_ms": 1.264,
+    "predict": 43,
+    "quality": "small_sample",
+    "requests": 45,
+    "reviewed": 32
+  }
+}

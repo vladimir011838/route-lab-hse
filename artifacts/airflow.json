@@ -1,0 +1,129 @@
+{
+  "airflow": "2.11.2",
+  "dag": "route_release",
+  "dependencies": {
+    "prepare": [
+      "evaluate"
+    ],
+    "evaluate": [
+      "validate"
+    ],
+    "validate": [
+      "publish"
+    ],
+    "publish": []
+  },
+  "runs": [
+    {
+      "dag_run_id": "manual__2026-12-20T10:01:41.177970+00:00",
+      "batch": "af-398f25b23e503746",
+      "target": "stable",
+      "state": "success",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "gate": true,
+      "mlflow_run": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+      "published": true,
+      "index_before": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "current": "26d36ad616b64c29a5e64f18c72a5b1c"
+      },
+      "index_after": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "current": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "previous": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      }
+    },
+    {
+      "dag_run_id": "manual__2026-12-20T10:01:50.441071+00:00",
+      "batch": "af-96b1c03dcfd469a8",
+      "target": "candidate",
+      "state": "success",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "gate": true,
+      "mlflow_run": "6f6e93114f3943bfa98966e6dcfedc03",
+      "published": true,
+      "index_before": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "current": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "previous": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      },
+      "index_after": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "candidate": "6f6e93114f3943bfa98966e6dcfedc03",
+        "current": "6f6e93114f3943bfa98966e6dcfedc03",
+        "previous": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      }
+    },
+    {
+      "dag_run_id": "manual__2026-12-20T10:01:59.689510+00:00",
+      "batch": "af-a1fc2b415ef5e01f",
+      "target": "fault",
+      "state": "failed",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "failed",
+        "publish": "upstream_failed"
+      },
+      "gate": false,
+      "mlflow_run": "53b5d12fd6884a27ad921a5398665ac2",
+      "published": false,
+      "index_before": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "candidate": "6f6e93114f3943bfa98966e6dcfedc03",
+        "current": "6f6e93114f3943bfa98966e6dcfedc03",
+        "previous": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      },
+      "index_after": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "candidate": "6f6e93114f3943bfa98966e6dcfedc03",
+        "current": "6f6e93114f3943bfa98966e6dcfedc03",
+        "previous": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      }
+    },
+    {
+      "dag_run_id": "manual__2026-12-20T10:02:06.311765+00:00",
+      "batch": "af-0b683eacdac9650a",
+      "target": "candidate",
+      "state": "success",
+      "tasks": {
+        "prepare": "success",
+        "evaluate": "success",
+        "validate": "success",
+        "publish": "success"
+      },
+      "gate": true,
+      "mlflow_run": "ee7b36ae55b8486dadbba7003cdfafb3",
+      "published": true,
+      "index_before": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "candidate": "6f6e93114f3943bfa98966e6dcfedc03",
+        "current": "6f6e93114f3943bfa98966e6dcfedc03",
+        "previous": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      },
+      "index_after": {
+        "baseline": "26d36ad616b64c29a5e64f18c72a5b1c",
+        "candidate": "ee7b36ae55b8486dadbba7003cdfafb3",
+        "current": "ee7b36ae55b8486dadbba7003cdfafb3",
+        "previous": "2dfa4e1f1d284d94bdb8196f8d3252e4",
+        "stable": "2dfa4e1f1d284d94bdb8196f8d3252e4"
+      }
+    }
+  ]
+}

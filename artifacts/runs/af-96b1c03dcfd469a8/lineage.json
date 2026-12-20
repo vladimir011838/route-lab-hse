@@ -1,0 +1,35 @@
+{
+  "batch": "af-96b1c03dcfd469a8",
+  "command": "python -m pipeline.run all --target candidate --batch af-96b1c03dcfd469a8",
+  "commit": "4d97c01a6eee4ae55ae967f7c800b7e1fd481e3f",
+  "dag_run_id": "manual__2026-12-20T10:01:50.441071+00:00",
+  "eval_version": "eval-v1",
+  "python": "3.12.16",
+  "sha256": {
+    "data/train.csv": "87eed71d53f5c66086637e705ff3cbc786c4116b025c29d1381869394a4d4cf0",
+    "eval/cases.jsonl": "0e80780c9360891df1cb43d4a80f68d1ff00491a5640fffff757e3535976654a",
+    "eval/shift.jsonl": "e5d8e55dbbbc961e6fd7bec2d65daec62af7da0590f860afb343bb180fcf4a58",
+    "params.yaml": "f37773d7b4d6bab76c7f5e06816473e214640431c2498b5c0ef71070fdcb6855"
+  },
+  "shift_version": "shift-v1",
+  "source_sha256": "75c08cfe9bdf32fdb7d1a2989ad99d2fb8a580c9dc990d1e852b62f0c7ac1fe2",
+  "started_utc": "2026-12-20T10:01:51.605166+00:00",
+  "target": "candidate",
+  "train_version": "train-v1",
+  "versions": {
+    "PyYAML": "6.0.3",
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8",
+    "mlflow": "3.10.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pydantic": "2.13.4",
+    "pytest": "8.4.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "uvicorn": "0.52.1"
+  }
+}
