@@ -8,17 +8,19 @@
 
 ## 1. Открыть проект и проверить исходные результаты
 
-В поставке есть распаковываемая копия файлов `route-lab/` и история Git в `route-lab.bundle`. Для проверки с историей выполните из папки с bundle следующие команды.
+Склонируйте [репозиторий](https://github.com/vladimir011838/route-lab-hse) и перейдите в каталог проекта.
 
 ```bash
-git clone route-lab.bundle route-check
+git clone https://github.com/vladimir011838/route-lab-hse.git route-check
 cd route-check
 git tag --list
 ```
 
+Для точного воспроизведения версии, проверенной в GitHub Actions, в новой копии выполните `git switch --detach v1.0.0`. Если работаете с архивом курса без доступа к GitHub, используйте в первой команде `git clone route-lab.bundle route-check` из каталога с файлом Bundle.
+
 Для запуска DVC используйте копию с историей Git. Остальные команды можно выполнять и прямо из `route-lab/`. При работе без Git для новых экспериментов используется отпечаток исходников. Все следующие команды выполняются из корня проекта, где лежат `params.yaml` и `Dockerfile`.
 
-Проверено на Linux x86-64 с Python 3.12.16 и Git. На macOS используйте Terminal или терминал VS Code, на Windows — WSL2. Нужны Python 3.12, Git, Bash и доступ к пакетам Python во время установки. Для последовательной демонстрации ориентир — два ядра, 4 ГБ ОЗУ и 4 ГБ свободного места без Docker. GPU, ключи и загрузка внешней модели не нужны. При другом пути к Python задайте `PYTHON_BIN`. На Mac с Python 3.14 рядом можно установить 3.12 и использовать команду `python3.12`.
+Проект проверен на Linux x86-64 с Python 3.12.16 и на macOS с Apple Silicon и Python 3.12.4. На macOS используйте Terminal или терминал VS Code, на Windows — WSL2. Нужны Python 3.12, Git, Bash и доступ к пакетам Python во время установки. Для последовательной демонстрации ориентир — два ядра, 4 ГБ ОЗУ и 4 ГБ свободного места без Docker. GPU, ключи и загрузка внешней модели не нужны. При другом пути к Python задайте `PYTHON_BIN`. На Mac с Python 3.14 рядом можно установить 3.12 и использовать команду `python3.12`.
 
 ### Быстрый просмотр без Airflow
 
@@ -179,9 +181,19 @@ docker load -i ../route-lab-linux-amd64.tar.gz
 SKIP_BUILD=1 bash scripts/docker_smoke.sh
 ```
 
-На Apple Silicon предпочтительна локальная сборка для архитектуры Mac. Готовый образ подготовлен для Linux amd64. В среде подготовки Docker Engine отсутствовал. Образ собран из слоёв официального Python 3.12.16 и приложения, зависимости установлены в каталог vendor внутри udocker. Архив загружен через udocker, выполнены HTTP-проверки [candidate](artifacts/container/candidate.json) и [stable](artifacts/container/stable.json). [Контрольная сумма и способ сборки](artifacts/container/image.json). Прямой запуск Dockerfile в Docker Engine следует проверить отдельно.
+На Apple Silicon предпочтительна локальная сборка для архитектуры Mac. Готовый образ подготовлен для Linux amd64. В среде подготовки Docker Engine отсутствовал. Образ собран из слоёв официального Python 3.12.16 и приложения, зависимости установлены в каталог vendor внутри udocker. Архив загружен через udocker, выполнены HTTP-проверки [candidate](artifacts/container/candidate.json) и [stable](artifacts/container/stable.json). [Контрольная сумма и способ сборки](artifacts/container/image.json). Локальная сборка из Dockerfile проверена в Docker Desktop на Apple Silicon для `linux/arm64`. Обе версии прошли проверку по HTTP. У контейнера с `stable-r2` подтверждён статус `healthy`.
 
-[CI](.github/workflows/ci.yml) запускается по push, pull request и вручную через Actions → route-lab → Run workflow. Выполняются тесты, положительная и отрицательная проверки порога, локальный выпуск, сборка Docker и smoke-test. Отчёты сохраняются и при отказе. Внешних ключей и GPU нет. Удалённый запуск Actions не выполнялся. Репозиторий подготовлен для передачи локально.
+### GitHub Actions
+
+[Сценарий CI](.github/workflows/ci.yml) запускается при отправке изменений, при создании и обновлении pull request и вручную через **Actions → route-lab → Run workflow**.
+
+[Запуск для коммита `3102c33`](https://github.com/vladimir011838/route-lab-hse/actions/runs/50646717125) в ветке `main` завершился успешно. Задача `verify` выполняет тесты, проверяет допуск `candidate` и блокировку `fault`, выпускает `stable` и `candidate` в отдельном окружении CI, собирает Docker-образ и проверяет обе модели через HTTP. Поэтому номера версий в реестре CI могут отличаться от сохранённой демонстрации. DVC и Airflow проверяются отдельно по инструкции выше.
+
+На странице запуска в разделе **Artifacts** доступен отчёт `evaluation`, пока действует срок его хранения. В нём собраны результаты сравнения моделей, отрицательной проверки и JSON-файлы выпусков. Для скачивания через GitHub CLI после входа в аккаунт выполните команду из корня проекта.
+
+```bash
+gh run download 50646717125 --repo vladimir011838/route-lab-hse --name evaluation --dir work/ci-50646717125
+```
 
 <a id="rollback"></a>
 ## 6. Мониторинг и откат
